@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<!-- saved from url=(0022)http://127.0.0.1:5000/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Language Translator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./Sign Language Translator_files/css2" rel="stylesheet">
+  <link rel="stylesheet" href="./Sign Language Translator_files/style.css">
+<style>
+  @keyframes slideIn {
+    from {
+      transform: translateX(400px);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+</style></head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-icon">✋</div>
+        <div>
+          <p class="brand-label">Sign Language</p>
+          <h1 class="brand-title">Translator</h1>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="http://127.0.0.1:5000/#home">Home</a>
+        <a href="http://127.0.0.1:5000/#features">Features</a>
+        <a href="http://127.0.0.1:5000/#how">How It Works</a>
+        <a href="http://127.0.0.1:5000/#contact">Contact</a>
+      </nav>
+      <div class="auth-buttons">
+        
+          <span class="user-name">shruti</span>
+          <button class="button button-secondary" id="logoutBtn">Logout</button>
+        
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <span class="eyebrow">Bridge the gap. Connect everyone.</span>
+          <h2>Real-time sign language translation with a sparkling modern UI.</h2>
+          <p>Convert gestures into text and speech instantly. Accessible communication for schools, healthcare, workplaces and communities.</p>
+          <div class="hero-actions">
+            
+              <a class="button button-primary" href="http://127.0.0.1:5000/#translator">Live Translator</a>
+            
+            <a class="button button-secondary" href="http://127.0.0.1:5000/#features">Learn More</a>
+          </div>
+          <div class="hero-trust">
+            <span>Trusted by</span>
+            <div class="trust-grid">
+              <div>Schools</div>
+              <div>Healthcare</div>
+              <div>Workplaces</div>
+              <div>NGOs</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+      <section class="translator-section" id="translator">
+        <div class="translator-container">
+          <h2>Sign Language Translator</h2>
+          
+          <div class="mode-selector">
+            <button class="mode-button active" data-mode="text2sign">
+              Text → Sign
+            </button>
+            <button class="mode-button" data-mode="sign2text">
+              Sign → Text
+            </button>
+          </div>
+
+          <div class="translator-layout">
+            <div class="input-panel">
+              <label>Input</label>
+              <textarea id="translatorInput" placeholder="Type a phrase to translate into sign language..." class="input-textarea"></textarea>
+              <div class="input-actions">
+                <button type="button" class="button button-secondary" id="cameraButton">
+                  📷 Capture
+                </button>
+                <button type="button" class="button button-secondary" id="uploadButton">
+                  📁 Upload Gesture
+                </button>
+                <input type="file" id="uploadInput" accept="image/*" style="display: none;">
+              </div>
+            </div>
+
+            <div class="translator-actions">
+              <button class="button button-primary" id="translateBtn">
+                Translate
+              </button>
+            </div>
+
+            <div class="gesture-support">
+              <p class="gesture-note">Supported gestures: hello, thank you, sorry, yes, no, please, good, bad, water, food, help, love.</p>
+            </div>
+
+            <div class="output-panel">
+              <label>Output</label>
+              <div id="translatorOutput" class="output-area">Your translated text or sign preview will appear here.</div>
+              <div class="output-actions">
+                <button class="button button-secondary" id="copyBtn">
+                  📋 Copy
+                </button>
+                <button class="button button-secondary" id="saveBtn">
+                  💾 Save
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="output-note" id="outputNote">Text → Sign mode selected.</div>
+        </div>
+      </section>
+      
+
+      <section class="features" id="features">
+        <h2>Powerful Features</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">🎥</div>
+            <h3>Real-time Capture</h3>
+            <p>Use your camera to capture sign gestures and translate them instantly</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🌐</div>
+            <h3>Multiple Languages</h3>
+            <p>Support for various sign language dialects and variants</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🔒</div>
+            <h3>Private &amp; Secure</h3>
+            <p>Your conversations stay private with end-to-end encryption</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">📱</div>
+            <h3>Mobile Friendly</h3>
+            <p>Accessible on all devices - desktop, tablet, or phone</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3>Lightning Fast</h3>
+            <p>Instant translations powered by advanced ML models</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">📊</div>
+            <h3>Translation History</h3>
+            <p>Keep track of all your translations for future reference</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="how" id="how">
+        <h2>How It Works</h2>
+        <div class="steps-container">
+          <div class="step">
+            <div class="step-number">1</div>
+            <h3>Sign or Type</h3>
+            <p>Either type text or show a sign gesture to your camera</p>
+          </div>
+          <div class="step">
+            <div class="step-number">2</div>
+            <h3>AI Recognition</h3>
+            <p>Our AI model recognizes and processes your input</p>
+          </div>
+          <div class="step">
+            <div class="step-number">3</div>
+            <h3>Instant Translation</h3>
+            <p>Get immediate translation in text or sign format</p>
+          </div>
+          <div class="step">
+            <div class="step-number">4</div>
+            <h3>Save &amp; Share</h3>
+            <p>Save your translations and share with others</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section">
+        <h2>Ready to bridge communication gaps?</h2>
+        <p>Start translating sign language today with our powerful AI translator</p>
+        
+          <a class="button button-primary button-large" href="http://127.0.0.1:5000/#translator">Start Translating</a>
+        
+      </section>
+
+      <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>Have questions or want to learn more? Reach out and we’ll get back to you soon.</p>
+        <div class="contact-cards">
+          <div class="contact-card">
+            <h3>Email</h3>
+            <p>support@signtranslator.com</p>
+          </div>
+          <div class="contact-card">
+            <h3>Phone</h3>
+            <p>+1 (555) 123-4567</p>
+          </div>
+          <div class="contact-card">
+            <h3>Address</h3>
+            <p>123 Inclusion Ave, Accessibility City</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <p>© 2024 Sign Language Translator. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="http://127.0.0.1:5000/#privacy">Privacy</a>
+          <a href="http://127.0.0.1:5000/#terms">Terms</a>
+          <a href="http://127.0.0.1:5000/#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="./Sign Language Translator_files/script.js.download"></script>
+
+</body></html>
